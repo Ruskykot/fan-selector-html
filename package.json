@@ -1,0 +1,33 @@
+{
+  "name": "fan-selector-html",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Автономный однофайловый подбор радиальных вентиляторов ВР 86-77 / ВР 280-46",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "build": "tsc && vite build && node scripts/postbuild.mjs && node scripts/check-single-file.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "jsdom": "^31.0.1",
+    "typescript": "^5.5.4",
+    "vite": "^8.3.6",
+    "vite-plugin-singlefile": "^2.3.0",
+    "vitest": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=22.12",
+    "pnpm": ">=10"
+  }
+}

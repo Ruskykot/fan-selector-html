@@ -1,0 +1,7 @@
+# Node
+node_modules/
+dist/
+
+# Локальные файлы окружения
+.env
+.env.local
